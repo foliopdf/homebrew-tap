@@ -11,7 +11,7 @@ class FoliopdfMcp < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-darwin-amd64.tar.gz"
-      sha256 "32bb377687c4b2591d8f76bf4c368d7164dcea0b53ed93c9fb9cc5efac1b2118"
+      sha256 "c65cf01faa84d5b16067616d2351b8ade40322ae3bdd98e4a222a7b5151dd1db"
 
       define_method(:install) do
         bin.install "foliopdf-mcp"
@@ -19,7 +19,7 @@ class FoliopdfMcp < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-darwin-arm64.tar.gz"
-      sha256 "27ffa4dbbaa8718ea2b3a4421823d6c06a1de1f3dea87daf3e14a4d4855e816a"
+      sha256 "748cf82f6f31e870f5096b45ab92fb769481547e4468fbe94b78cdbb4bea381c"
 
       define_method(:install) do
         bin.install "foliopdf-mcp"
@@ -30,14 +30,14 @@ class FoliopdfMcp < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-linux-amd64.tar.gz"
-      sha256 "0564b55cd3b08a2b1c6fd41e89e0403a95bdfe485455523756e16e7ef5bbc41a"
+      sha256 "b86d3a14d3001c1c4f25340c45f02cc5cc775022c36a490f821fb72c743fbeb5"
       define_method(:install) do
         bin.install "foliopdf-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-linux-arm64.tar.gz"
-      sha256 "70c4c2c0c484e8bad5b2e058817e01e3385f8a4d526cc1de69c8dd3bb73e32e9"
+      sha256 "1921460e72920cbbfeedf14b0d2a92fdfa72cf62a4af32e4461eb8069ea9c5dc"
       define_method(:install) do
         bin.install "foliopdf-mcp"
       end
