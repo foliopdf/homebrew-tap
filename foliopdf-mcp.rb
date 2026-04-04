@@ -5,21 +5,21 @@
 class FoliopdfMcp < Formula
   desc "MCP server for FolioPDF — PDF rendering tools for AI agents"
   homepage "https://foliopdf.dev"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-darwin-amd64.tar.gz"
-      sha256 "c65cf01faa84d5b16067616d2351b8ade40322ae3bdd98e4a222a7b5151dd1db"
+      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.1/foliopdf-mcp-darwin-amd64.tar.gz"
+      sha256 "5f4ec61adf4a4bfd22e04a34536c2220e08111efa468a87ef9bdaae21774a8e9"
 
       define_method(:install) do
         bin.install "foliopdf-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-darwin-arm64.tar.gz"
-      sha256 "748cf82f6f31e870f5096b45ab92fb769481547e4468fbe94b78cdbb4bea381c"
+      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.1/foliopdf-mcp-darwin-arm64.tar.gz"
+      sha256 "700b93ec648ef507fb3938237d38143901b90a4c0290e6f20b1871d047fbda0d"
 
       define_method(:install) do
         bin.install "foliopdf-mcp"
@@ -29,15 +29,15 @@ class FoliopdfMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-linux-amd64.tar.gz"
-      sha256 "b86d3a14d3001c1c4f25340c45f02cc5cc775022c36a490f821fb72c743fbeb5"
+      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.1/foliopdf-mcp-linux-amd64.tar.gz"
+      sha256 "91e678541337c089c1ffabca6d8d84fbcb1319baa7ea7fd9bd27abc8c7814983"
       define_method(:install) do
         bin.install "foliopdf-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.0/foliopdf-mcp-linux-arm64.tar.gz"
-      sha256 "1921460e72920cbbfeedf14b0d2a92fdfa72cf62a4af32e4461eb8069ea9c5dc"
+      url "https://github.com/foliopdf/foliopdf-mcp/releases/download/v0.2.1/foliopdf-mcp-linux-arm64.tar.gz"
+      sha256 "f001319decbb05627f566e90b025370d94c2670669f5dd838de4c2839cf549c4"
       define_method(:install) do
         bin.install "foliopdf-mcp"
       end
